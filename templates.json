@@ -1,0 +1,286 @@
+{
+  "go-library-template": {
+    "description": "Go library template for open source modules: tests on Linux, macOS and Windows, golangci-lint, govulncheck, automatic releases and everything contributors need.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "go",
+      "golang",
+      "go-library",
+      "golang-library",
+      "go-module",
+      "golangci-lint"
+    ]
+  },
+  "go-cli-template": {
+    "description": "Go CLI template for open source command-line tools: standard library flags, tests, golangci-lint, GoReleaser binaries for Linux, macOS and Windows, and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "go",
+      "golang",
+      "cli",
+      "command-line",
+      "go-cli",
+      "goreleaser"
+    ]
+  },
+  "go-api-template": {
+    "description": "Go REST API template built on net/http and Golpher: structured logs, timeouts, graceful shutdown, distroless Docker image, tests, CI and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "go",
+      "golang",
+      "rest-api",
+      "golang-api",
+      "golpher",
+      "docker",
+      "backend",
+      "boilerplate"
+    ]
+  },
+  "typescript-library-template": {
+    "description": "TypeScript library template for npm packages: ESM, strict types, Biome, the Node.js test runner, npm trusted publishing with provenance, and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "typescript",
+      "typescript-library",
+      "npm-package",
+      "nodejs",
+      "esm",
+      "biome",
+      "library"
+    ]
+  },
+  "typescript-cli-template": {
+    "description": "TypeScript CLI template for Node.js command-line tools: node:util parseArgs, Biome, built-in test runner, npm trusted publishing, and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "typescript",
+      "cli",
+      "nodejs",
+      "command-line",
+      "npm-package",
+      "typescript-cli",
+      "npx"
+    ]
+  },
+  "fastify-typescript-template": {
+    "description": "Fastify TypeScript template for REST APIs: Fastify 5, Zod environment validation, Helmet, CORS, rate limiting, Biome, tests, Docker, CI and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "fastify",
+      "typescript",
+      "fastify-template",
+      "rest-api",
+      "nodejs",
+      "boilerplate",
+      "zod",
+      "biome",
+      "docker",
+      "backend"
+    ],
+    "renamedFrom": "fastify_template"
+  },
+  "rust-library-template": {
+    "description": "Rust library template for crates: Clippy, rustfmt, doc tests, minimum supported Rust version, cargo-deny, crates.io trusted publishing and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "rust",
+      "rust-library",
+      "crate",
+      "cargo",
+      "clippy",
+      "cargo-deny",
+      "library"
+    ]
+  },
+  "rust-cli-template": {
+    "description": "Rust CLI template with clap: integration tests, Clippy, cargo-deny, release binaries for Linux, macOS and Windows, and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "rust",
+      "cli",
+      "command-line",
+      "rust-cli",
+      "clap",
+      "cargo",
+      "cross-platform"
+    ]
+  },
+  "python-library-template": {
+    "description": "Python library template with uv, Ruff, mypy and pytest: typed package, tests on Python 3.11 to 3.14, PyPI trusted publishing and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "python",
+      "python-library",
+      "python-package",
+      "uv",
+      "ruff",
+      "mypy",
+      "pytest",
+      "pypi"
+    ]
+  },
+  "python-cli-template": {
+    "description": "Python CLI template with uv and argparse: Ruff, mypy, pytest, runs with uvx or pipx, PyPI trusted publishing and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "python",
+      "cli",
+      "command-line",
+      "python-cli",
+      "uv",
+      "ruff",
+      "pytest",
+      "pypi"
+    ]
+  },
+  "java-library-template": {
+    "description": "Java library template with Maven: Java 21, JUnit 6, Spotless formatting, sources and Javadoc jars, JitPack, CI and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "java",
+      "java-library",
+      "maven",
+      "junit",
+      "java-21",
+      "spotless",
+      "library"
+    ]
+  },
+  "spring-boot-api-template": {
+    "description": "Spring Boot 4 REST API template: Java 21, PostgreSQL, Flyway, Spring Data JPA, Testcontainers, problem details, container image, CI and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "spring-boot",
+      "spring-boot-4",
+      "java",
+      "rest-api",
+      "postgresql",
+      "flyway",
+      "testcontainers",
+      "spring-data-jpa",
+      "boilerplate",
+      "backend"
+    ],
+    "renamedFrom": "springboot3_skeleton"
+  },
+  "react-typescript-template": {
+    "description": "React TypeScript template with Vite: React 19, strict types, Biome, Vitest, Testing Library, Cloudflare Workers deploy, CI and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "react",
+      "typescript",
+      "vite",
+      "react-template",
+      "react-typescript",
+      "vitest",
+      "biome",
+      "cloudflare-workers",
+      "boilerplate",
+      "frontend"
+    ],
+    "renamedFrom": "react_template"
+  },
+  "sveltekit-cloudflare-template": {
+    "description": "SvelteKit template for Cloudflare Workers: Svelte 5 runes, TypeScript, Vitest, Biome, Wrangler deploy, CI and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "sveltekit",
+      "svelte",
+      "svelte5",
+      "cloudflare-workers",
+      "typescript",
+      "sveltekit-template",
+      "vite",
+      "boilerplate"
+    ]
+  },
+  "astro-website-template": {
+    "description": "Astro website template for blogs, docs and landing pages: typed Markdown content, sitemap, canonical links, SEO and broken link tests, Cloudflare deploy and CI.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "astro",
+      "astro-template",
+      "blog",
+      "static-site",
+      "seo",
+      "typescript",
+      "markdown",
+      "cloudflare-workers",
+      "website-template",
+      "landing-page"
+    ]
+  },
+  "agent-skills-template": {
+    "description": "Agent skills template: publish SKILL.md skills as a Claude Code plugin marketplace and through the Skills CLI, with validation in CI and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "skill-md",
+      "ai-agents",
+      "claude-code-plugin",
+      "skills",
+      "developer-tools"
+    ]
+  },
+  "paco-library-template": {
+    "description": "Library template for the Paco programming language: tests on Linux, macOS and Windows, formatting, releases and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "paco",
+      "pacolang",
+      "programming-language",
+      "library"
+    ]
+  },
+  "paco-cli-template": {
+    "description": "CLI template for the Paco programming language: options, help, tests on Linux, macOS and Windows, native release binaries and a contributor-ready repository.",
+    "topics": [
+      "template",
+      "open-source",
+      "github-template",
+      "paco",
+      "pacolang",
+      "programming-language",
+      "cli",
+      "command-line",
+      "native"
+    ]
+  }
+}
